@@ -3,26 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alchemy Loop</title>
+<title>Astami Studios — Games</title>
+<meta name="description" content="Mobile games by Astami Studios: Alchemy Loop and Eternal Pharaon: Idle Pyramid.">
 <style>
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
          background: linear-gradient(160deg, #3b2a5c, #e2867a); color: #2b2118; min-height: 100vh;
-         display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; }
-  .card { background: #f4e6cf; border: 4px solid #6b4a2b; border-radius: 20px; max-width: 520px; width: 100%;
-          padding: 32px 28px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
-  h1 { margin: 0 0 8px; font-size: 2rem; color: #6b3f12; }
-  p { line-height: 1.5; }
-  a.btn { display: inline-block; margin: 8px 6px; padding: 12px 20px; border-radius: 12px; text-decoration: none;
-          font-weight: 600; background: #3f9b3a; color: #fff; }
-  a.btn.alt { background: #6b4a2b; }
+         padding: 32px 20px; box-sizing: border-box; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header.site { text-align: center; color: #fff; margin-bottom: 28px; }
+  header.site h1 { margin: 0 0 6px; font-size: 2.2rem; letter-spacing: .02em; }
+  header.site p { margin: 0; opacity: .9; }
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .card { border-radius: 20px; padding: 28px 24px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.3);
+          display: flex; flex-direction: column; }
+  .card h2 { margin: 0 0 4px; font-size: 1.7rem; }
+  .card .tag { margin: 0 0 10px; font-size: .9rem; font-weight: 600; opacity: .75; }
+  .card p { line-height: 1.5; flex: 1; }
+  .alchemy { background: #f4e6cf; border: 4px solid #6b4a2b; }
+  .alchemy h2 { color: #6b3f12; }
+  .pharaon { background: #f6e7b8; border: 4px solid #8a6417; }
+  .pharaon h2 { color: #1f3f6b; }
+  a.btn { display: inline-block; margin: 6px; padding: 12px 20px; border-radius: 12px; text-decoration: none;
+          font-weight: 600; color: #fff; }
+  .alchemy a.btn { background: #3f9b3a; }
+  .alchemy a.btn.alt { background: #6b4a2b; }
+  .pharaon a.btn { background: #1f5fa8; }
+  .pharaon a.btn.alt { background: #8a6417; }
+  footer { text-align: center; color: #fff; margin-top: 28px; font-size: .95rem; }
+  footer a { color: #fff; }
 </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Alchemy Loop</h1>
-    <p>A puzzle game about alchemy: combine the six elemental spheres, fulfil 72 orders and restore the Academy.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.astami.AlchemyLoop">Google Play</a>
-    <a class="btn alt" href="privacy.html">Privacy Policy</a>
-  </div>
+<div class="wrap">
+  <header class="site">
+    <h1>Astami Studios</h1>
+    <p>Small mobile games made with care</p>
+  </header>
+
+  <main class="games">
+    <section class="card pharaon">
+      <h2>Eternal Pharaon</h2>
+      <p class="tag">Idle Pyramid</p>
+      <p>An idle building game set in ancient Egypt: hire workers, appoint foremen and raise seven great monuments, from the Great Pyramid and the Sphinx to Abu Simbel and the Pharos Lighthouse.</p>
+      <div>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.astami.eternalpharaon">Google Play</a>
+        <a class="btn alt" href="https://sites.google.com/view/eternal-pharaon-privacy/">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="card alchemy">
+      <h2>Alchemy Loop</h2>
+      <p class="tag">Puzzle</p>
+      <p>A puzzle game about alchemy: combine the six elemental spheres, fulfil 72 orders and restore the Academy.</p>
+      <div>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.astami.AlchemyLoop">Google Play</a>
+        <a class="btn alt" href="privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Contact: <a href="mailto:astami.studios@gmail.com">astami.studios@gmail.com</a>
+  </footer>
+</div>
 </body>
 </html>
